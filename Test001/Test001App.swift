@@ -11,7 +11,7 @@ import SwiftUI
 struct Test001App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView3()
         }
     }
 }
